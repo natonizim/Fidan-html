@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Nato & Fidan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f4f4f4;
+      color: #222;
+      min-height: 100vh;
+    }
+
+    header {
+      background: #111;
+      color: #fff;
+      text-align: center;
+      padding: 70px 20px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      margin-top: 10px;
+      opacity: 0.8;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: #fff;
+      padding: 30px;
+      border-radius: 12px;
+      margin-bottom: 25px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      margin-bottom: 12px;
+    }
+
+    .btn {
+      margin-top: 15px;
+      padding: 10px 25px;
+      border: none;
+      border-radius: 20px;
+      background: #111;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #000;
+    }
+
+    .hidden {
+      display: none;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.85rem;
+      opacity: 0.6;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Nato & Fidan</h1>
+    <p>Kardeşlik kan bağı değil, duruş meselesi</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Fidan</h2>
+      <p>
+        Sessiz ama sağlam.
+        Gerektiğinde yanında, gerektiğinde arkanda duran türden.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Nato</h2>
+      <p>
+        Direkt konuşur.
+        Lafı dolandırmaz.
+        Kardeşini de kimseye yedirmez.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Kardeş Mesajı</h2>
+      <button class="btn" onclick="goster()">Göster</button>
+      <div id="kardes" class="hidden">
+        “Aynı evde büyümek değil mesele,  
+        aynı tarafta durabilmek.”
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © Nato & Fidan
+  </footer>
+
+  <script>
+    function goster() {
+      document.getElementById("kardes").classList.toggle("hidden");
+    }
+  </script>
+
+</body>
+</html>
